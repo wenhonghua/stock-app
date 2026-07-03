@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#059669" />
+    <meta name="description" content="家庭库存管家 - 管理衣物、食物、医药和工具，智能提醒过期时间" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="库存管家" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <title>家庭库存管家</title>
+    <script type="module" crossorigin src="/assets/index-sVIMX3Ki.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-VcH4xfuh.css">
+  </head>
+  <body class="bg-gray-50">
+    <div id="root"></div>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("/sw.js").catch(() => {});
+      }
+    </script>
+  </body>
+</html>
